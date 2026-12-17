@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects · プロジェクト — Aryasena Ridsi Maulid</title>
+  <meta name="description" content="Selected Electrical Engineering, Embedded Systems, Industrial IoT, and Homelab infrastructure projects by Aryasena Ridsi Maulid." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..500;1,6..72,400..500&family=Noto+Sans+JP:wght@400;500;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body id="top">
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="monogram-wrap">
+        <button type="button" class="monogram-btn" title="Click to rotate monogram stamp" aria-label="Rotate monogram stamp">
+          <span class="monogram-box" aria-hidden="true">
+            <span class="monogram-row"><span>A</span><span>R</span><span>Y</span></span>
+            <span class="monogram-row"><span>S</span><span>E</span><span>—</span></span>
+            <span class="monogram-row"><span>N</span><span>A</span><span>·</span></span>
+          </span>
+          <span class="monogram-edge" aria-hidden="true">セナ</span>
+        </button>
+        <a href="index.html" class="brand-label">
+          <span class="brand-name">Aryasena Ridsi Maulid</span>
+          <span class="brand-jp">アリヤセナ・電気工学</span>
+        </a>
+      </div>
+
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html" class="nav-link">Introduction<sup>0</sup></a>
+        <a href="projects.html" class="nav-link is-active">Projects<sup>1</sup></a>
+        <a href="about.html" class="nav-link">About<sup>2</sup></a>
+        <a href="gallery.html" class="nav-link">Gallery<sup>3</sup></a>
+        <a href="gallery.html#contact" class="nav-link">Contact<sup>4</sup></a>
+      </nav>
+
+      <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileDrawer">
+        Menu ≡
+      </button>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <ul class="mobile-drawer-list">
+        <li><a href="index.html" class="mobile-drawer-link"><span>Introduction · はじめまして</span><span class="eyebrow">0</span></a></li>
+        <li><a href="projects.html" class="mobile-drawer-link"><span>Projects · プロジェクト</span><span class="eyebrow">1</span></a></li>
+        <li><a href="about.html" class="mobile-drawer-link"><span>About · プロフィール</span><span class="eyebrow">2</span></a></li>
+        <li><a href="gallery.html" class="mobile-drawer-link"><span>Gallery · ギャラリー</span><span class="eyebrow">3</span></a></li>
+        <li><a href="gallery.html#contact" class="mobile-drawer-link"><span>Contact · コンタクト</span><span class="eyebrow">4</span></a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero container">
+      <div class="page-hero-grid">
+        <div class="reveal">
+          <p class="section-kicker">Selected Works — 制作実績</p>
+          <h1 class="jp-display">プロジェクト<span class="sup-num">1</span></h1>
+        </div>
+        <div class="reveal delay-1">
+          <p class="prose">
+            Nine documented systems spanning commercial building energy metering, zero-install browser firmware
+            tooling, wearable sensors, DIY 12V backup power, and self-hosted Linux virtualization. Select any card
+            to read the full engineering sheet.
+          </p>
+        </div>
+      </div>
+
+      <div class="filter-bar reveal delay-2" role="group" aria-label="Filter projects by category">
+        <button type="button" class="filter-pill is-active" data-filter="all">All Works (9)</button>
+        <button type="button" class="filter-pill" data-filter="industrial">Industrial IoT</button>
+        <button type="button" class="filter-pill" data-filter="embedded">Embedded &amp; Hardware</button>
+        <button type="button" class="filter-pill" data-filter="infrastructure">Infrastructure</button>
+      </div>
+    </section>
+
+    <section class="page-section--tight container">
+      <div class="projects-grid" id="allProjectsGrid"></div>
+    </section>
+
+    <section class="page-section container">
+      <div class="hairline-top" style="padding-top:2.5rem;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem;">
+        <div>
+          <p class="eyebrow eyebrow--muted">NEXT CHAPTER</p>
+          <p class="prose">Explore my academic background, internship timeline, and technical skill spines.</p>
+        </div>
+        <a href="about.html" class="btn-editorial">About &amp; Skills <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="eyebrow">ARYASENA RIDSI MAULID · SURABAYA</p>
+        <p class="mono-meta" style="margin-top:0.35rem;">Projects Index · プロジェクト一覧</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html" class="read-more-link">Home</a>
+        <a href="about.html" class="read-more-link">About</a>
+        <a href="gallery.html" class="read-more-link">Gallery</a>
+        <a href="#top" class="read-more-link">ページトップへ ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Case Study Modal -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-label="Project Case Study">
+    <div class="modal-sheet">
+      <button type="button" class="modal-close" data-close-modal>Close ×</button>
+      <div id="projectModalBody"></div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

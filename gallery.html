@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery &amp; Contact · ギャラリー — Aryasena Ridsi Maulid</title>
+  <meta name="description" content="Hardware visual journal and direct contact postcard for Aryasena Ridsi Maulid." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..500;1,6..72,400..500&family=Noto+Sans+JP:wght@400;500;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body id="top">
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="monogram-wrap">
+        <button type="button" class="monogram-btn" title="Click to rotate monogram stamp" aria-label="Rotate monogram stamp">
+          <span class="monogram-box" aria-hidden="true">
+            <span class="monogram-row"><span>A</span><span>R</span><span>Y</span></span>
+            <span class="monogram-row"><span>S</span><span>E</span><span>—</span></span>
+            <span class="monogram-row"><span>N</span><span>A</span><span>·</span></span>
+          </span>
+          <span class="monogram-edge" aria-hidden="true">セナ</span>
+        </button>
+        <a href="index.html" class="brand-label">
+          <span class="brand-name">Aryasena Ridsi Maulid</span>
+          <span class="brand-jp">アリヤセナ・電気工学</span>
+        </a>
+      </div>
+
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html" class="nav-link">Introduction<sup>0</sup></a>
+        <a href="projects.html" class="nav-link">Projects<sup>1</sup></a>
+        <a href="about.html" class="nav-link">About<sup>2</sup></a>
+        <a href="gallery.html" class="nav-link is-active">Gallery<sup>3</sup></a>
+        <a href="#contact" class="nav-link">Contact<sup>4</sup></a>
+      </nav>
+
+      <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileDrawer">
+        Menu ≡
+      </button>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <ul class="mobile-drawer-list">
+        <li><a href="index.html" class="mobile-drawer-link"><span>Introduction · はじめまして</span><span class="eyebrow">0</span></a></li>
+        <li><a href="projects.html" class="mobile-drawer-link"><span>Projects · プロジェクト</span><span class="eyebrow">1</span></a></li>
+        <li><a href="about.html" class="mobile-drawer-link"><span>About · プロフィール</span><span class="eyebrow">2</span></a></li>
+        <li><a href="gallery.html" class="mobile-drawer-link"><span>Gallery · ギャラリー</span><span class="eyebrow">3</span></a></li>
+        <li><a href="#contact" class="mobile-drawer-link"><span>Contact · コンタクト</span><span class="eyebrow">4</span></a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- Asymmetric Gallery Block (Mirrors Reference's トラベル 6 Panel) -->
+    <section class="page-hero container">
+      <div class="gallery-feature-split reveal">
+        <div class="gallery-stone-panel">
+          <p class="section-kicker">Visual Journal — ラボ写真記録</p>
+          <h1 class="jp-display">ギャラリー<span class="sup-num">3</span></h1>
+          <p class="prose">
+            Real hardware snapshots, workbench prototypes, backup power builds, and self-hosted computing nodes—paired
+            with two editorial concept visuals for projects whose personal bench photos are still being prepared.
+          </p>
+          <blockquote class="editorial-quote">
+            “I wanted this portfolio to capture the quiet geometry, warm paper tone, and deliberate clarity
+            characteristic of contemporary Japanese editorial design.”
+          </blockquote>
+          <p class="gallery-hint"><strong>Click</strong> on any snapshot to expand.</p>
+        </div>
+
+        <div class="gallery-stacked-col" id="galleryStacked"></div>
+      </div>
+
+      <div class="gallery-strip-grid reveal delay-1" id="galleryStrip"></div>
+      <div class="gallery-extra-grid reveal delay-2" id="galleryExtra"></div>
+    </section>
+
+    <!-- Contact Section (Page 4) -->
+    <section class="page-section hairline-top container" id="contact">
+      <div class="contact-grid">
+        <div class="reveal">
+          <p class="section-kicker">Get in Touch — お問い合わせ</p>
+          <h2 class="jp-display">コンタクト<span class="sup-num">4</span></h2>
+          <p class="prose" style="margin-top:1.15rem;">
+            Open to Electrical Engineering, Embedded Systems, and Industrial IoT internships, research
+            collaborations, and engineering discussions. Feel free to send a note or reach out directly.
+          </p>
+
+          <ul class="contact-link-list">
+            <li class="contact-link-row">
+              <div>
+                <p class="eyebrow eyebrow--muted">EMAIL</p>
+                <a href="#" data-profile-link="email" class="prose" style="font-size:1rem;">24050874194@mhs.unesa.ac.id</a>
+              </div>
+              <button type="button" class="copy-btn" id="copyEmailBtn">Copy</button>
+            </li>
+            <li class="contact-link-row">
+              <div>
+                <p class="eyebrow eyebrow--muted">PHONE / WHATSAPP</p>
+                <a href="#" data-profile-link="phone" class="prose" style="font-size:1rem;">+62 858-9581-4283</a>
+              </div>
+              <span class="mono-meta">WIB (UTC+7)</span>
+            </li>
+            <li class="contact-link-row">
+              <div>
+                <p class="eyebrow eyebrow--muted">LOCATION</p>
+                <span class="prose" style="font-size:1rem;">Surabaya, East Java, Indonesia</span>
+              </div>
+              <span class="mono-meta">UNESA</span>
+            </li>
+            <li class="contact-link-row">
+              <div>
+                <p class="eyebrow eyebrow--muted">PROFILES</p>
+                <div style="display:flex;flex-wrap:wrap;gap:1.1rem;margin-top:0.2rem;">
+                  <a href="https://www.linkedin.com/in/aryasena-ridsi-maulid-68241b310/" data-profile-link="linkedin" target="_blank" rel="noopener" class="read-more-link" style="padding-top:0;">LinkedIn ↗</a>
+                  <a href="https://github.com/Ichiokuu" data-profile-link="github" target="_blank" rel="noopener" class="read-more-link" style="padding-top:0;">GitHub ↗</a>
+                  <a href="https://www.instagram.com/aryasenarm_/" data-profile-link="instagram" target="_blank" rel="noopener" class="read-more-link" style="padding-top:0;">Instagram ↗</a>
+                </div>
+              </div>
+              <span class="mono-meta">PUBLIC LINKS</span>
+            </li>
+          </ul>
+        </div>
+
+        <form class="postcard reveal delay-1" id="postcardForm">
+          <div class="postcard-header">
+            <div>
+              <p class="eyebrow">DIGITAL POSTCARD · はがき</p>
+              <p class="mono-meta" style="margin-top:0.3rem;">Writes directly to your email client</p>
+            </div>
+            <div class="postcard-stamp-box" id="postcardStamp" aria-hidden="true">
+              <span>切手</span>
+              <span>STAMP</span>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="senderName" class="eyebrow eyebrow--muted">Your Name · お名前</label>
+            <input type="text" id="senderName" name="name" placeholder="e.g. Budi Santoso" required />
+          </div>
+
+          <div class="form-field">
+            <label for="senderEmail" class="eyebrow eyebrow--muted">Email Address</label>
+            <input type="email" id="senderEmail" name="email" placeholder="name@company.com" required />
+          </div>
+
+          <div class="form-field">
+            <label for="senderMessage" class="eyebrow eyebrow--muted">Message · メッセージ</label>
+            <textarea id="senderMessage" name="message" rows="4" placeholder="Hello Sena, I'd like to discuss an embedded/IoT project or internship..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn-editorial">Send Postcard <span aria-hidden="true">→</span></button>
+          <p class="form-feedback" id="postcardFeedback" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="eyebrow">ARYASENA RIDSI MAULID · SURABAYA</p>
+        <p class="mono-meta" style="margin-top:0.35rem;">Gallery &amp; Contact · ギャラリーと連絡先</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html" class="read-more-link">Home</a>
+        <a href="projects.html" class="read-more-link">Projects</a>
+        <a href="about.html" class="read-more-link">About</a>
+        <a href="#top" class="read-more-link">ページトップへ ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="modal-backdrop" id="lightboxModal" role="dialog" aria-modal="true" aria-label="Image Lightbox">
+    <div class="lightbox-sheet">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:1rem;">
+        <p class="eyebrow eyebrow--muted" id="lightboxMeta">SNAPSHOT</p>
+        <button type="button" class="modal-close" data-close-modal>Close ×</button>
+      </div>
+      <div class="lightbox-img-wrap">
+        <img id="lightboxImg" src="" alt="" />
+      </div>
+      <h3 class="card-title" id="lightboxTitle" style="margin-top:0;"></h3>
+      <p class="prose" id="lightboxCaption" style="font-size:0.95rem;"></p>
+      <div class="lightbox-controls" style="margin-top:1rem;">
+        <button type="button" class="copy-btn" id="lbPrev">← Previous</button>
+        <button type="button" class="copy-btn" id="lbNext">Next →</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
